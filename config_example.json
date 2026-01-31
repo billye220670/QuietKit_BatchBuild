@@ -1,0 +1,30 @@
+{
+  "ueEnginePath": "C:\\Program Files\\Epic Games\\UE_5.5\\Engine\\Build\\BatchFiles\\RunUAT.bat",
+  "gitPath": "git",
+  "projects": [
+    {
+      "name": "TT",
+      "rootPath": "C:\\Tinttex\\TT",
+      "gitPullScript": "C:\\Tinttex\\TT\\git_pull.bat",
+      "uprojectPath": "C:\\Tinttex\\TT\\TT.uproject",
+      "outputPath": "C:\\Tinttex\\Builds\\TT",
+      "platform": "Win64",
+      "cookFlavor": "",
+      "configuration": "Development",
+      "enabled": true,
+      "extraArgs": ""
+    },
+    {
+      "name": "YZYP",
+      "rootPath": "C:\\Tinttex\\YZYP",
+      "gitPullScript": "C:\\Tinttex\\YZYP\\git_pull.bat",
+      "uprojectPath": "C:\\Tinttex\\YZYP\\YZYP.uproject",
+      "outputPath": "C:\\Tinttex\\Builds\\YZYP",
+      "platform": "Android",
+      "cookFlavor": "ASTC",
+      "configuration": "Development",
+      "enabled": true,
+      "extraArgs": ""
+    }
+  ]
+}

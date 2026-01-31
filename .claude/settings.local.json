@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(dotnet build:*)",
+      "Bash(dotnet run)",
+      "Bash(taskkill:*)",
+      "Bash(TASKKILL //F //IM BatchBuilder.exe)",
+      "Bash(powershell -Command \"Get-Process | Where-Object {$_ProcessName -like ''*Automation*'' -or $_ProcessName -like ''*UnrealBuild*''} | Format-Table ProcessName, Id -AutoSize\")"
+    ]
+  }
+}
