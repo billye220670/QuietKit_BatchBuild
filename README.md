@@ -18,11 +18,27 @@
 - Unreal Engine 4.x / 5.x (已安装)
 - Git (已安装并配置到系统 PATH)
 
-## 安装与运行
+## 下载与安装
 
-### 方式一：下载便携版 (推荐)
+### 直接下载便携版 (推荐)
 
-前往 [Releases](https://github.com/billye220670/QuietKit_BatchBuild/releases) 页面下载最新版本的便携包：
+前往 [Releases](https://github.com/billye220670/QuietKit_BatchBuild/releases) 页面下载最新版本：
+
+- **v1.0.0**: [下载 QuietKit_BatchBuild.zip](https://github.com/billye220670/QuietKit_BatchBuild/releases/download/v1.0.0/QuietKit_BatchBuild.zip)
+
+下载后解压到任意目录，直接运行 `BatchBuilder.exe` 即可。
+
+### 便携版包含
+
+解压后包含以下文件，可直接复制到其他电脑使用：
+
+```
+QuietKit_BatchBuild/
+├── BatchBuilder.exe          # 主程序
+├── BatchBuilder.dll
+├── *.dll                     # 所有依赖库
+└── ...                       # 其他资源文件
+```
 
 1. 下载 `QuietKit_BatchBuild.zip`
 2. 解压到任意目录
@@ -143,6 +159,16 @@ A: 在 `config.json` 的 `projects` 数组中添加多个项目配置即可。
 - .NET 9.0 WPF
 - C# 12
 - Newtonsoft.Json 13.0.4
+
+## 更新日志
+
+### v1.0.0 (2026-01-31)
+
+- 首次发布
+- 批量打包 Unreal Engine 项目
+- 支持 Git Pull 自动更新
+- 实时进度显示 (Git/Cook/Stage/Pak/Archive)
+- 多平台支持 (Win64/Android)
 
 ## License
 
